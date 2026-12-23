@@ -1,0 +1,81 @@
+state = {
+	id = 361
+	name = "STATE_361"
+	manpower = 1000
+	state_category = rural
+	resources = {
+		aluminium = 0
+		chromium = 0
+		oil = 0
+		rubber = 0
+		steel = 0
+		tungsten = 0
+	}
+	history = {
+		#owner = IAX
+		buildings = {
+			infrastructure = 1
+			arms_factory = 0
+			industrial_complex = 0
+		}
+		#add_core_of = IAX
+	}
+	provinces = {
+		4562
+		4563
+		4564
+		4566
+		4568
+		4567
+		4570
+		4571
+		4572
+		4573
+		4574
+		4575
+		4576
+		4580
+		4581
+		4582
+		4583
+		4584
+		4587
+		4588
+		4590
+		4594
+		4595
+		4596
+		4597
+		4598
+		4599
+		4600
+		4601
+		4604
+		4605
+		4859
+		4865
+		4868
+		4871
+		4877
+		4881
+		4887
+		6732
+		6744
+		9009
+		9014
+		9019
+		9021
+		9025
+		9026
+		9029
+		9259
+		9264
+		9271
+		9273
+		9276
+		9281
+		9284
+		9286
+	}
+	local_supplies = 0
+}
